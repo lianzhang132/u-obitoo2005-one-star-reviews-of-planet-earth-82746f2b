@@ -1,0 +1,5 @@
+# Ignore local build and editor artifacts; the entry itself is main.ts.
+node_modules/
+.output/
+*.log
+.DS_Store
